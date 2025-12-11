@@ -10,21 +10,19 @@
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#10b981"
+      "backgroundColor": "#ffffff"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/splash.png",
-        "backgroundColor": "#10b981"
+        "backgroundColor": "#ffffff"
       },
       "package": "com.mohammad11.karafshabits"
     },
     "ios": {
       "supportsTablet": true
     },
-    "plugins": [
-      "expo-font"
-    ],
+    "plugins": ["expo-font"],
     "extra": {
       "eas": {
         "projectId": "4aea4dd3-b19d-4278-9fdc-7cb5091bc256"

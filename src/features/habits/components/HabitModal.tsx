@@ -67,7 +67,7 @@ export const HabitModal: React.FC<HabitModalProps> = ({
             className=" font-iran bg-brand-primarySoft rounded-xl px-3 py-2 text-brand-text border border-brand-primary/10 mb-2 text-sm"
           />
 
-          <View className="flex-row justify-end mt-2">
+          <View className="flex-row justify-end gap-2 mt-2">
             <Pressable
               className="px-3 py-2 rounded-xl bg-slate-100 ml-2"
               onPress={onCancel}

@@ -50,7 +50,7 @@ export const ValueModal: React.FC<ValueModalProps> = ({
             className="bg-brand-primarySoft font-iran rounded-xl px-3 py-2 text-brand-text border border-brand-primary/10 mb-3 text-sm"
           />
 
-          <View className="flex-row justify-end">
+          <View className="flex-row justify-end gap-2">
             <Pressable
               className="px-3 font-iran py-2 rounded-xl bg-slate-100 ml-2"
               onPress={onCancel}
