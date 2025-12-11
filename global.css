@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    Text {
+        @apply font-iran;
+    }
+
+    TextInput {
+        @apply font-iran;
+    }
+}
